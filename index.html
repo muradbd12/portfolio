@@ -20,7 +20,7 @@
 <meta name="google-site-verification" content="SvitTqhl3idRkwoKguPbtdL07UdxxcAWnmg7UgjtpTI" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mosharraf Hossain Murad — Systems & Network Engineer | Chattogram, Bangladesh</title>
-<meta name="description" content="Mosharraf Hossain Murad (Murad) — Systems & Network Engineer from Feni, raised and based in Chattogram. B.Sc. in EEE from Port City International University; Diploma in Engineering from Chittagong Polytechnic Institute. Works in network infrastructure & ICT at Chittagong Port Authority.">
+<meta name="description" content="Mosharraf Hossain Murad (Murad) — Systems & Network Engineer from Feni, raised and based in Chattogram. B.Sc. in EEE from Port City International University; Diploma in Engineering from Chittagong Polytechnic Institute. Works in network, ICT & port terminal operations at Chittagong Port.">
 <meta name="keywords" content="Mosharraf Hossain, Murad, Mosharraf Hossain Murad, Hossain Murad, Mosharraf Hossain EEE, Port City International University EEE graduate, Chittagong Polytechnic Institute diploma, CCNA engineer Chittagong, network engineer Bangladesh, Chittagong Port Authority ICT, floating solar hydro microgrid thesis, Smart Hybrid Solar Wind Microgrid">
 <meta name="author" content="Mosharraf Hossain Murad">
 <link rel="canonical" href="https://muradbd12.github.io/portfolio/">
@@ -28,7 +28,7 @@
 <!-- Open Graph -->
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Mosharraf Hossain Murad — Systems &amp; Network Engineer">
-<meta property="og:description" content="Systems &amp; Network Engineer from Feni, raised and based in Chattogram. B.Sc. EEE (Port City International University) · Diploma in Engineering (Chittagong Polytechnic Institute). CCNA Certified.">
+<meta property="og:description" content="Systems &amp; Network Engineer from Feni, raised and based in Chattogram. B.Sc. EEE (Port City International University) · Diploma in Engineering (Chittagong Polytechnic Institute). CCNA-trained.">
 <meta property="og:image" content="https://muradbd12.github.io/portfolio/assets/og-image.png">
 <meta property="og:image:secure_url" content="https://muradbd12.github.io/portfolio/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -44,7 +44,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mosharraf Hossain Murad — Systems &amp; Network Engineer">
-<meta name="twitter:description" content="Systems &amp; Network Engineer from Feni, raised and based in Chattogram. B.Sc. EEE, Port City International University. CCNA Certified.">
+<meta name="twitter:description" content="Systems &amp; Network Engineer from Feni, raised and based in Chattogram. B.Sc. EEE, Port City International University. CCNA-trained.">
 <meta name="twitter:image" content="https://muradbd12.github.io/portfolio/assets/og-image.png">
 <meta name="twitter:image:alt" content="Mosharraf Hossain Murad — Systems &amp; Network Engineer">
 
@@ -55,11 +55,11 @@
   "@type": "Person",
   "name": "Mosharraf Hossain Murad",
   "alternateName": ["Murad", "Mosharraf Hossain", "Mosharraf", "M H Murad"],
-  "description": "Systems & Network Engineer, originally from Feni, raised and based in Chattogram, Bangladesh. B.Sc. in Electrical & Electronic Engineering from Port City International University; Diploma in Engineering (Power Technology) from Chittagong Polytechnic Institute. Works in network infrastructure and ICT at Chittagong Port Authority.",
-  "jobTitle": "Systems Engineer / Network & ICT Professional",
+  "description": "Systems & Network Engineer, originally from Feni, raised and based in Chattogram, Bangladesh. B.Sc. in Electrical & Electronic Engineering from Port City International University; Diploma in Engineering (Power Technology) from Chittagong Polytechnic Institute. Works in network infrastructure, ICT and port terminal operations at Chittagong Port.",
+  "jobTitle": "Operation Support Executive / Network & ICT Professional",
   "worksFor": {
     "@type": "Organization",
-    "name": "IICT - BUET (on-site at Chittagong Port Authority)"
+    "name": "DataSoft Systems Bangladesh Limited (on-site at Chittagong Port Authority)"
   },
   "alumniOf": [
     {
@@ -87,6 +87,7 @@
   "knowsAbout": [
     "Network Engineering",
     "Terminal Operating Systems",
+    "Port Terminal Operations",
     "Industrial Automation",
     "CCNA Networking",
     "Floating Solar PV Systems",
@@ -706,6 +707,129 @@
   .docs-item .di-name{font-size:13.5px;color:var(--text-primary);font-weight:500;}
   .docs-item .di-sub{font-size:11px;color:var(--text-faint);font-family:'IBM Plex Mono',monospace;margin-top:2px;}
   .docs-item .di-arrow{color:var(--text-faint);font-size:16px;}
+
+  /* =====================  PREMIUM DESIGN LAYER  ===================== */
+  ::selection{background:var(--accent);color:var(--on-accent);}
+  html{scroll-behavior:smooth;}
+  body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+  ::-webkit-scrollbar{width:10px;}
+  ::-webkit-scrollbar-track{background:var(--bg);}
+  ::-webkit-scrollbar-thumb{background:linear-gradient(var(--accent-line),var(--border-strong));border-radius:10px;border:2px solid var(--bg);}
+
+  /* aurora glow + film grain behind everything */
+  body::before{
+    content:"";position:fixed;inset:-20vh -10vw;z-index:-1;pointer-events:none;
+    background:
+      radial-gradient(42vw 36vw at 12% 8%, var(--accent-glow), transparent 70%),
+      radial-gradient(38vw 34vw at 92% 22%, color-mix(in srgb, var(--accent) 28%, #7c5cff) , transparent 72%),
+      radial-gradient(46vw 40vw at 55% 105%, var(--accent-soft), transparent 70%);
+    opacity:.55;filter:blur(40px);animation:auroraShift 22s ease-in-out infinite alternate;
+  }
+  html[data-theme="light"] body::before{opacity:.35;}
+  @media (prefers-color-scheme: light){html:not([data-theme]) body::before{opacity:.35;}}
+  body::after{
+    content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.05;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  @keyframes auroraShift{from{transform:translate3d(-2%,-1%,0) scale(1);}to{transform:translate3d(3%,2%,0) scale(1.08);}}
+
+  .scroll-progress{position:fixed;top:0;left:0;width:100%;height:3px;z-index:3000;transform-origin:0 50%;transform:scaleX(0);
+    background:linear-gradient(90deg,var(--accent),var(--accent-hover),#8b5cf6);box-shadow:0 0 14px var(--accent-glow);}
+
+  /* glass navigation */
+  header.topnav{
+    background:color-mix(in srgb, var(--bg) 70%, transparent);
+    backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);
+    border-bottom:1px solid var(--border);
+  }
+  nav.links a{transition:color .25s, background-color .25s;}
+
+  /* typography */
+  h1.headline{letter-spacing:-0.035em;line-height:1.04;}
+  h1.headline .accent-word{
+    background:linear-gradient(110deg,var(--accent) 0%,var(--accent-hover) 45%,#8b5cf6 100%);
+    background-size:200% auto;-webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:transparent;animation:shimmerText 6s linear infinite;
+  }
+  @keyframes shimmerText{to{background-position:200% center;}}
+  h2.section-title{
+    letter-spacing:-0.025em;
+    background:linear-gradient(120deg,var(--text-primary) 55%,var(--accent));
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;
+    background:var(--accent-soft);border:1px solid var(--accent-line);backdrop-filter:blur(8px);
+  }
+
+  /* buttons */
+  .btn{border-radius:12px;transition:transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s, background-color .3s, border-color .3s;}
+  .btn-primary{
+    background:linear-gradient(135deg,var(--accent),var(--accent-hover));
+    box-shadow:0 10px 28px -10px var(--accent-glow), inset 0 1px 0 rgba(255,255,255,.35);
+  }
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 38px -10px var(--accent-glow), inset 0 1px 0 rgba(255,255,255,.4);}
+  .btn-ghost{background:color-mix(in srgb, var(--bg-panel) 55%, transparent);backdrop-filter:blur(10px);}
+  .btn-ghost:hover{transform:translateY(-3px);}
+
+  /* stats */
+  .stat .num{
+    background:linear-gradient(180deg,var(--text-primary),var(--accent));
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
+  }
+
+  /* glass cards with cursor spotlight */
+  .panel,.cert-card,.badge-card,.quicklist,form.terminal-form{
+    position:relative;border-radius:18px;
+    background-color:color-mix(in srgb, var(--bg-panel) 68%, transparent);
+    background-image:radial-gradient(380px circle at var(--mx,50%) var(--my,0%), var(--accent-soft), transparent 62%);
+    border:1px solid var(--border-strong);
+    backdrop-filter:blur(14px) saturate(150%);-webkit-backdrop-filter:blur(14px) saturate(150%);
+    box-shadow:var(--shadow-sm), inset 0 1px 0 color-mix(in srgb, var(--text-primary) 8%, transparent);
+    transition:transform .4s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .4s;
+  }
+  .panel:hover,.cert-card:hover{
+    transform:translateY(-6px);border-color:var(--accent-line);
+    box-shadow:0 22px 50px -22px rgba(0,0,0,.55), 0 0 32px -6px var(--accent-glow), inset 0 1px 0 color-mix(in srgb, var(--text-primary) 10%, transparent);
+  }
+  .panel-title svg,.cert-icon{filter:drop-shadow(0 0 8px var(--accent-glow));}
+  .cert-card .tag{border-radius:999px;background:var(--accent-soft);border:1px solid var(--accent-line);}
+  .badge-card{transition:transform .25s ease-out, box-shadow .4s;will-change:transform;}
+  .badge-photo{border-radius:16px;box-shadow:0 0 0 1px var(--accent-line), 0 18px 50px -18px var(--accent-glow);}
+  .badge-card::before{animation:ringPulse 3.2s ease-in-out infinite;}
+  @keyframes ringPulse{50%{opacity:.45;}}
+
+  /* timeline */
+  .job-period{
+    display:inline-block;padding:4px 12px;border-radius:999px;
+    background:var(--accent-soft);border:1px solid var(--accent-line);color:var(--accent);
+  }
+  .job::before{box-shadow:0 0 0 4px var(--accent-soft), 0 0 16px var(--accent-glow);}
+  .job li{transition:color .2s;}
+
+  /* gallery */
+  .gallery-item{border-radius:18px;overflow:hidden;border:1px solid var(--border-strong);transition:transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s;}
+  .gallery-item img{transition:transform .8s cubic-bezier(.2,.8,.2,1), filter .5s;}
+  .gallery-item:hover{transform:translateY(-4px);box-shadow:0 26px 54px -24px rgba(0,0,0,.6), 0 0 30px -8px var(--accent-glow);}
+  .gallery-item:hover img{transform:scale(1.07);}
+
+  /* forms */
+  .field input,.field textarea{border-radius:12px;transition:border-color .25s, box-shadow .25s, background-color .25s;}
+  .field input:focus,.field textarea:focus{box-shadow:0 0 0 4px var(--accent-soft);}
+  button.submit-btn{border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-hover));transition:transform .3s, box-shadow .3s;}
+  button.submit-btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px -12px var(--accent-glow);}
+  .chip{border-radius:999px;transition:transform .25s, border-color .25s;}
+  .chip:hover{transform:translateY(-2px);border-color:var(--accent-line);}
+
+  /* scroll reveal (class added only by JS, removed after it plays) */
+  .reveal{opacity:0;transform:translateY(26px) scale(.985);filter:blur(6px);
+    transition:opacity .8s cubic-bezier(.2,.8,.2,1) var(--d,0ms), transform .8s cubic-bezier(.2,.8,.2,1) var(--d,0ms), filter .8s ease var(--d,0ms) !important;}
+  .reveal.in{opacity:1;transform:none;filter:none;}
+
+  @media (prefers-reduced-motion: reduce){
+    body::before,h1.headline .accent-word,.badge-card::before{animation:none;}
+    html{scroll-behavior:auto;}
+  }
 </style>
 </head>
 <body>
@@ -822,14 +946,14 @@
     <div class="hero-grid">
       <div>
         <div class="eyebrow">Status: Available for opportunities</div>
-        <h1 class="headline">Keeping <span class="accent-word">networks</span>, terminals &amp; control systems running — with zero downtime.</h1>
-        <p class="hero-sub">I'm Mosharraf Hossain Murad — an Electrical &amp; Electronic Engineer working across network infrastructure, data center operations, and industrial control systems at one of Bangladesh's largest seaports.</p>
+        <h1 class="headline">Keeping <span class="accent-word">networks</span>, terminals &amp; control systems running — without interruption.</h1>
+        <p class="hero-sub">I'm Mosharraf Hossain Murad — an Electrical &amp; Electronic Engineer working across network infrastructure, data center operations, and port terminal operations at one of Bangladesh's largest seaports.</p>
         <div class="cta-row">
           <a href="#" class="btn btn-primary" id="openDocsBtn">📄 Documents</a>
           <a href="#contact" class="btn btn-ghost">Get in touch →</a>
         </div>
         <div class="stat-strip">
-          <div class="stat"><span class="num">3+</span><span class="lbl">Years Experience</span></div>
+          <div class="stat"><span class="num">3</span><span class="lbl">Years Experience</span></div>
           <div class="stat"><span class="num">10+</span><span class="lbl">Switches &amp; Routers</span></div>
           <div class="stat"><span class="num">20+</span><span class="lbl">Cameras Installed</span></div>
           <div class="stat"><span class="num">10+</span><span class="lbl">Mesh Access Points</span></div>
@@ -839,7 +963,7 @@
         <img src="assets/murad.png" alt="Mosharraf Hossain Murad" class="badge-photo">
         <div class="badge-meta">
           <div class="badge-row"><span class="k">NAME</span><span class="v">Mosharraf Hossain Murad</span></div>
-          <div class="badge-row"><span class="k">ROLE</span><span class="v">Systems Engineer</span></div>
+          <div class="badge-row"><span class="k">ROLE</span><span class="v">ICT &amp; Port Operations</span></div>
           <div class="badge-row"><span class="k">BASE</span><span class="v">Chattogram, BD</span></div>
           <div class="badge-row"><span class="k">STATUS</span><span class="v on">● ONLINE</span></div>
         </div>
@@ -852,15 +976,15 @@
     <span class="node-label">01 · About</span>
     <div class="about-grid">
       <div class="about-text">
-        <h2 class="section-title">3+ years of keeping critical systems online.</h2>
-        <p>I'm <strong>Mosharraf Hossain Murad</strong> — originally from Feni, raised and based in Chattogram. I hold a <strong>B.Sc. in Electrical &amp; Electronic Engineering from Port City International University</strong> and a <strong>Diploma in Engineering from Chittagong Polytechnic Institute</strong>. I'm a detail-oriented professional with hands-on experience across <strong>network infrastructure, data center maintenance, and Terminal Operating Systems (TOS)</strong>. My work has centered on Chittagong Port Authority — configuring 10+ Cisco and BDCOM switches/routers, managing 10+ mesh wireless access points and 20+ CCTV cameras, and resolving complex integration issues that keep one of Bangladesh's busiest seaports running without interruption.</p>
-        <p>Before moving into ICT, I spent over a year in <strong>industrial automation</strong> — commissioning control systems for H2O2 and H2 plants, installing field instruments to P&amp;ID specification, and routing DCS panel terminations. Combined with my ICT career, that adds up to <strong>3+ years of hands-on professional experience</strong> — and that background in precision, documentation, and systems-thinking now shapes how I approach every network I manage.</p>
+        <h2 class="section-title">3 years of keeping critical systems online.</h2>
+        <p>I'm <strong>Mosharraf Hossain Murad</strong> — originally from Feni, raised and based in Chattogram. I hold a <strong>B.Sc. in Electrical &amp; Electronic Engineering from Port City International University</strong> and a <strong>Diploma in Engineering from Chittagong Polytechnic Institute</strong>. I'm a detail-oriented professional with hands-on experience across <strong>network infrastructure, data center maintenance, and Terminal Operating Systems (TOS)</strong>. My work has centered on Chittagong Port Authority — configuring 10+ Cisco and BDCOM switches/routers, managing 10+ mesh wireless access points and 20+ CCTV cameras, and resolving complex integration issues that keep one of Bangladesh's busiest seaports running without interruption. Today I support <strong>port terminal operations</strong> as an Operation Support Executive at DataSoft Systems Bangladesh Limited, working with Navis N4, XPS and PCS.</p>
+        <p>Before moving into ICT, I spent over a year in <strong>industrial automation</strong> — commissioning control systems for H2O2 and H2 plants, installing field instruments to P&amp;ID specification, and routing DCS panel terminations. Alongside <strong>3 years of hands-on ICT and port-operations experience</strong>, that background in precision, documentation, and systems-thinking now shapes how I approach every network I manage.</p>
       </div>
       <div class="quicklist">
         <div class="qrow"><span class="k">Origin</span><span class="v">Born in Feni · raised in Chattogram</span></div>
         <div class="qrow"><span class="k">Location</span><span class="v">Chattogram, Bangladesh</span></div>
-        <div class="qrow"><span class="k">Focus</span><span class="v">Networking · ICT · Automation</span></div>
-        <div class="qrow"><span class="k">Certified</span><span class="v">CCNA · APTIS B2</span></div>
+        <div class="qrow"><span class="k">Focus</span><span class="v">Networking · ICT · Port Operations</span></div>
+        <div class="qrow"><span class="k">Credentials</span><span class="v">CCNA-focused · APTIS B2</span></div>
         <div class="qrow"><span class="k">Education</span><span class="v">B.Sc. EEE · Diploma in Eng.</span></div>
         <div class="qrow"><span class="k">Languages</span><span class="v">Bengali · English</span></div>
         <div class="qrow"><span class="k">Birthday</span><span class="v">26 May</span></div>
@@ -875,14 +999,28 @@
     <div class="timeline">
       <div class="job">
         <div class="job-head">
+          <span class="job-role">Operation Support Executive</span>
+          <span class="job-period mono">OCT 2026 — PRESENT</span>
+        </div>
+        <div class="job-org">DataSoft Systems Bangladesh Limited · On-site at Chittagong Port Authority</div>
+        <ul>
+          <li>Supporting vessel planning, yard movement and delivery planning to help vessels sail and berth at the earliest time.</li>
+          <li>Monitoring container discharge and loading between vessels and the yard, along with vessel operation, yard planning and equipment control.</li>
+          <li>Ensuring smooth container gate-in and gate-out processes for export and import.</li>
+          <li>Monitoring container stock inventory and supporting warehouse activities for LCL containers.</li>
+          <li>Using Navis N4, XPS and PCS for container load/unload, vehicle gate-in/gate-out and FCL/LCL operations.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head">
           <span class="job-role">Assistant Systems Engineer</span>
-          <span class="job-period mono">OCT 2024 — PRESENT</span>
+          <span class="job-period mono">OCT 2024 — MAY 2026</span>
         </div>
         <div class="job-org">IICT – BUET · On-site at Chittagong Port Authority</div>
         <ul>
-          <li>Managing the post-implementation phase and ongoing maintenance of the Terminal Operating System (TOS).</li>
-          <li>Collaborating with engineering and IT teams to minimize vulnerabilities and guarantee zero downtime during software updates.</li>
-          <li>Troubleshooting network and system integration issues to keep logistics operations running at scale.</li>
+          <li>Managed the post-implementation phase and ongoing maintenance of the Terminal Operating System (TOS).</li>
+          <li>Collaborated with engineering and IT teams to minimize vulnerabilities and maintain uninterrupted operations during software updates.</li>
+          <li>Troubleshot network and system integration issues to keep logistics operations running at scale.</li>
         </ul>
       </div>
       <div class="job">
@@ -894,7 +1032,7 @@
         <ul>
           <li>Supervised daily operations, routine maintenance and critical troubleshooting within the Port's Data Center.</li>
           <li>Configured and optimized BDCOM &amp; Cisco switches, routers, and Sophos/Cambium wireless access points across the terminal.</li>
-          <li>Installed and configured CC cameras; resolved RJ-45 cabling issues and performed fiber optic cable splicing.</li>
+          <li>Installed and configured CCTV cameras; resolved RJ-45 cabling issues and performed fiber optic cable splicing.</li>
           <li>Handled computer, software and printer setup across core heavy machinery (RTG, QGC, SC).</li>
           <li>Diagnosed mobile network and hardware issues to maintain uninterrupted terminal operations.</li>
         </ul>
@@ -920,10 +1058,19 @@
     <h2 class="section-title" style="margin-bottom:44px;">Core Systems</h2>
     <div class="panel-grid">
       <div class="panel">
+        <div class="panel-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg>Port Terminal Operations</div>
+        <div class="panel-skill"><span class="led"></span>Navis N4 TOS · XPS · PCS</div>
+        <div class="panel-skill"><span class="led"></span>Vessel &amp; yard operations monitoring</div>
+        <div class="panel-skill"><span class="led"></span>Container gate-in / gate-out</div>
+        <div class="panel-skill"><span class="led"></span>FCL / LCL container handling</div>
+      </div>
+      <div class="panel">
         <div class="panel-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="14" width="20" height="7" rx="1.5"/><path d="M6 14v-3a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3M6 17.5h.01M10 17.5h.01"/></svg>Networking</div>
         <div class="panel-skill"><span class="led"></span>10+ Cisco &amp; BDCOM switches/routers configured</div>
         <div class="panel-skill"><span class="led"></span>Router setup &amp; VLAN configuration</div>
         <div class="panel-skill"><span class="led"></span>LAN / WAN management</div>
+        <div class="panel-skill"><span class="led"></span>Network troubleshooting</div>
+        <div class="panel-skill"><span class="led"></span>Basic AD, DNS &amp; DHCP concepts</div>
       </div>
       <div class="panel">
         <div class="panel-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.82a15 15 0 0 1 20 0M5 12.86a10 10 0 0 1 14 0M8.5 17a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1" fill="currentColor" stroke="none"/></svg>Wireless &amp; Security</div>
@@ -941,6 +1088,7 @@
         <div class="panel-skill"><span class="led"></span>Server &amp; computer setup</div>
         <div class="panel-skill"><span class="led"></span>Software installation</div>
         <div class="panel-skill"><span class="led"></span>Printer install &amp; sharing</div>
+        <div class="panel-skill"><span class="led"></span>Hardware troubleshooting</div>
       </div>
       <div class="panel">
         <div class="panel-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Industrial Automation</div>
@@ -955,6 +1103,12 @@
         <div class="panel-skill"><span class="led"></span>Video editing &amp; graphic design</div>
         <div class="panel-skill"><span class="led"></span>Mobile app development</div>
       </div>
+      <div class="panel">
+        <div class="panel-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>Data Analysis &amp; BI</div>
+        <div class="panel-skill"><span class="led"></span>Working knowledge: Python &amp; SQL</div>
+        <div class="panel-skill"><span class="led"></span>Advanced Excel</div>
+        <div class="panel-skill"><span class="led"></span>Power BI · Tableau · Looker Studio</div>
+      </div>
     </div>
   </section>
 
@@ -966,13 +1120,13 @@
       <div class="cert-card">
         <span class="tag mono">72H</span>
         <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="14" width="20" height="7" rx="1.5"/><path d="M6 14v-3a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3M6 17.5h.01M10 17.5h.01"/></svg></span>
-        <div class="cert-name">CCNA — Cisco Certified Network Associate</div>
+        <div class="cert-name">CCNA-Focused Networking Course</div>
         <div class="cert-issuer">CSL Training Institute, Dhaka</div>
       </div>
       <div class="cert-card">
         <span class="tag mono">B2 · 86/100</span>
         <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
-        <div class="cert-name">APTIS English Certification</div>
+        <div class="cert-name">APTIS English Test — Reading &amp; Writing</div>
         <div class="cert-issuer">British Council, Sheikh Kamal IT &amp; Incubation Centre</div>
       </div>
       <div class="cert-card">
@@ -1029,6 +1183,18 @@
         <div class="cert-name">Verbal Communication in English</div>
         <div class="cert-issuer">Workplace Skills Development Academy, New Zealand</div>
       </div>
+      <div class="cert-card">
+        <span class="tag mono">30D</span>
+        <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></span>
+        <div class="cert-name">PLC for Diploma Engineers — 30-Day Webinar</div>
+        <div class="cert-issuer">Gobeshona Learning Academy</div>
+      </div>
+      <div class="cert-card">
+        <span class="tag mono">30D</span>
+        <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
+        <div class="cert-name">Solar PV System Design — 30-Day Webinar</div>
+        <div class="cert-issuer">Gobeshona Learning Academy</div>
+      </div>
     </div>
   </section>
 
@@ -1051,8 +1217,8 @@
       </div>
       <div class="edu-row">
         <div>
-          <div class="edu-degree">Secondary School Certificate — Science</div>
-          <div class="edu-school">Bandar Mohammadia Dakhil Madrasha</div>
+          <div class="edu-degree">Dakhil Examination (SSC Equivalent) — Science</div>
+          <div class="edu-school">Bandar Mohammadia Dakhil Madrasah</div>
         </div>
       </div>
     </div>
@@ -1379,7 +1545,7 @@
   // ---- Documents list + password-gated preview (hashed check, no file-level password) ----
   const DOC_PASSWORD_HASH = "926f834d0e2682864cfb9fc987ce666458b3c86e36ca51d981c3953d194ecb93";
   const DOCUMENTS = [
-    { name: 'Curriculum Vitae (CV)', sub: 'PDF · 2 pages', file: 'assets/Mosharraf_Hossain_CV.pdf',
+    { name: 'Curriculum Vitae (CV)', sub: 'PDF · 3 pages', file: 'assets/Mosharraf_Hossain_CV.pdf',
       icon: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/>' },
     { name: 'AI for Smart Productivity — Certificate', sub: 'PDF · Batch 4', file: 'assets/ai-workshop-certificate.pdf',
       icon: '<circle cx="12" cy="8" r="5"/><path d="M8.5 12.5 7 21l5-3 5 3-1.5-8.5"/>' },
@@ -1507,6 +1673,64 @@
   try { savedAccent = localStorage.getItem('theme-accent') || 'cyan'; } catch(e) {}
   applyMode(savedMode, false);
   applyAccent(savedAccent, false);
+
+  // ---- Premium layer: progress bar, cursor spotlight, 3D tilt, count-up, scroll reveal ----
+  (function(){
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var bar = document.createElement('div'); bar.className = 'scroll-progress'; document.body.appendChild(bar);
+    function onScroll(){
+      var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+      bar.style.transform = 'scaleX(' + (max > 0 ? h.scrollTop / max : 0) + ')';
+    }
+    window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+    document.querySelectorAll('.panel,.cert-card,.badge-card,.quicklist,form.terminal-form').forEach(function(el){
+      el.addEventListener('pointermove', function(e){
+        var r = el.getBoundingClientRect();
+        el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+    });
+    if (reduce) return;
+
+    var card = document.querySelector('.badge-card');
+    if (card && window.matchMedia('(hover:hover)').matches) {
+      card.addEventListener('pointermove', function(e){
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        card.style.transform = 'perspective(900px) rotateY(' + (x * 8) + 'deg) rotateX(' + (-y * 8) + 'deg)';
+      });
+      card.addEventListener('pointerleave', function(){ card.style.transform = ''; });
+    }
+    if (!('IntersectionObserver' in window)) return;
+
+    document.querySelectorAll('.stat .num').forEach(function(n){
+      var m = n.textContent.trim().match(/^(\d+)(\D*)$/); if (!m) return;
+      var end = +m[1], suf = m[2]; n.textContent = '0' + suf;
+      var io2 = new IntersectionObserver(function(es){
+        if (!es[0].isIntersecting) return; io2.disconnect();
+        var t0 = performance.now();
+        (function tick(t){
+          var p = Math.min(1, (t - t0) / 1100);
+          n.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + suf;
+          if (p < 1) requestAnimationFrame(tick);
+        })(t0);
+      }, {threshold:.6});
+      io2.observe(n);
+    });
+
+    var targets = document.querySelectorAll('.hero-grid > *, h2.section-title, .about-text p, .quicklist, .job, .panel, .cert-card, .gallery-item, .edu-row, .contact-info-row, form.terminal-form, .chip-row');
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (!en.isIntersecting) return;
+        var el = en.target; el.classList.add('in'); io.unobserve(el);
+        setTimeout(function(){ el.classList.remove('reveal', 'in'); el.style.removeProperty('--d'); }, 1200);
+      });
+    }, {threshold:.1, rootMargin:'0px 0px -5% 0px'});
+    targets.forEach(function(el, i){
+      el.classList.add('reveal'); el.style.setProperty('--d', ((i % 6) * 70) + 'ms'); io.observe(el);
+    });
+  })();
 </script>
 
 </body>
